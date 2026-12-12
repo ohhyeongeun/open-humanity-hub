@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hot-osm",
+    "name": "Humanitarian OpenStreetMap Team (HOT)",
+    "category": "humanitarian-mapping",
+    "effort": "10 min",
+    "url": "https://tasks.hotosm.org/",
+    "summary": "위성 지도를 보고 재난·취약 지역의 도로와 건물을 매핑해 현장 구호와 인프라 계획을 지원합니다."
+  },
+  {
+    "id": "zooniverse",
+    "name": "Zooniverse Citizen Science",
+    "category": "citizen-science",
+    "effort": "5 min",
+    "url": "https://www.zooniverse.org/",
+    "summary": "천문학, 생물학, 기후, 역사 연구의 실제 데이터를 분류해 과학 연구와 논문에 직접 기여합니다."
+  },
+  {
+    "id": "folding-at-home",
+    "name": "Folding@home",
+    "category": "distributed-computing",
+    "effort": "Background",
+    "url": "https://foldingathome.org/",
+    "summary": "유휴 컴퓨팅 자원을 단백질 접힘 시뮬레이션에 기부해 알츠하이머·암·감염병 연구를 가속합니다."
+  },
+  {
+    "id": "boinc",
+    "name": "BOINC (Berkeley Open Infrastructure for Network Computing)",
+    "category": "distributed-computing",
+    "effort": "Background",
+    "url": "https://boinc.berkeley.edu/",
+    "summary": "기후 모델링, 천체물리학, 분자생물학 등 다양한 공익 과학 프로젝트에 연산 자원을 분산 기부합니다."
+  },
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia & Wikimedia Commons",
+    "category": "open-knowledge",
+    "effort": "15 min",
+    "url": "https://www.wikipedia.org/",
+    "summary": "검증된 출처를 바탕으로 지식을 편집·번역해 누구나 무료로 접근할 수 있는 공공 지식 기반을 확장합니다."
+  },
+  {
+    "id": "open-food-facts",
+    "name": "Open Food Facts",
+    "category": "climate-health",
+    "effort": "5 min",
+    "url": "https://world.openfoodfacts.org/",
+    "summary": "전 세계 식품의 영양 성분과 환경 영향을 오픈 데이터베이스로 구축해 공중 보건과 투명성을 높입니다."
+  }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Humanity Hub</title>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Open Humanity Hub</h1>
+      <p class="subtitle">
+        누구나 바로 참여할 수 있는 인류 발전·시민 과학·인도주의 오픈소스 프로젝트 허브
+      </p>
+
+      <section class="controls" aria-label="프로젝트 필터 및 검색">
+        <select id="category-filter" aria-label="분야 필터">
+          <option value="all">전체 분야</option>
+          <option value="humanitarian-mapping">인도주의 지도</option>
+          <option value="citizen-science">시민 과학</option>
+          <option value="distributed-computing">분산 컴퓨팅</option>
+          <option value="open-knowledge">오픈 지식</option>
+          <option value="climate-health">기후·보건</option>
+        </select>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="프로젝트 이름 또는 설명 검색..."
+          aria-label="프로젝트 검색"
+        />
+      </section>
+
+      <p id="result-count" class="result-count"></p>
+      <ul id="initiative-list" class="list"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
