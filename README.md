@@ -1,20 +1,45 @@
 # Open Humanity Hub
 
-인류 발전에 기여하는 시민 과학, 인도주의 지도 제작, 분산 컴퓨팅, 오픈 지식, 기후·보건 프로젝트를 큐레이션하는 오픈소스 허브입니다.
+인류 발전에 기여하는 시민 과학, 인도주의 지도 제작, 분산 컴퓨팅, 오픈 지식, 기후·보건 프로젝트를 큐레이션하는 오픈소스 웹 디렉토리와 공익 데이터 검증 도구 모음입니다.
 
-## 빠른 시작
+## 저장소 구성
+
+- **웹 디렉토리 (`src/`, `data/initiatives.json`, `index.html`)**: TypeScript + Vite 기반의 정적 프로젝트 탐색·필터링 웹 앱
+- **Geo Fold Audit (`tools/geo-fold-audit/`)**: 공간 교차검증(CV) 분할의 지리적 전이 거리(W1 / 최근접 거리 프로파일)를 감사하는 Python CLI 및 실험 도구 (자세한 사용법은 [tools/geo-fold-audit/README.md](./tools/geo-fold-audit/README.md) 참고)
+
+## 웹 디렉토리 빠른 시작
 
 ```bash
 npm ci
 npm run dev
 ```
 
-## 검증 및 빌드
+### 웹 디렉토리 검증 및 빌드
 
 ```bash
 npm run lint
 npm test
+npx tsc --noEmit
 npm run build
+```
+
+## Geo Fold Audit (`tools/geo-fold-audit/`)
+
+표준 라이브러리만 사용하는 Python 3.10+ 도구로, 교차검증 분할과 예측 대상 격자 사이의 공간 거리 분포 차이를 JSON으로 출력합니다.
+
+```bash
+python tools/geo-fold-audit/geo_fold_audit.py \
+  tools/geo-fold-audit/samples.csv \
+  tools/geo-fold-audit/targets.csv \
+  --folds interleaved grouped --radii 10
+```
+
+### Python 도구 테스트 및 린트
+
+```bash
+cd tools/geo-fold-audit
+python -m unittest discover -v
+ruff check .
 ```
 
 ## 첫 GitHub 배포 및 릴리스 절차
