@@ -1,0 +1,5 @@
+x,y,interleaved,grouped
+0,0,A,A
+10,0,B,A
+100,0,A,B
+110,0,B,B
