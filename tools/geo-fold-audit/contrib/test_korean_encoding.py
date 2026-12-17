@@ -3,9 +3,10 @@
 Run in a checkout of that revision with pytest and the graph dependencies:
 python -m pytest -q test_korean_encoding.py
 """
+
 import pytest
 
-from libpysal import graph
+graph = pytest.importorskip("libpysal.graph")
 
 
 @pytest.mark.parametrize("fmt", ["gal", "gwt"])

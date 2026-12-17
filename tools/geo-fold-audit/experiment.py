@@ -1,8 +1,10 @@
 """Paired survey sites, two prediction domains and a synthetic 1-NN regression."""
 # SPDX-License-Identifier: MIT OR Apache-2.0
-from math import dist, sin, cos
+
+from math import cos, dist, sin
 from random import Random
 from statistics import mean
+
 from geo_fold_audit import audit
 
 
@@ -30,8 +32,10 @@ def run(seed):
         report = audit(samples, data, list(splits))
         truth = mean(error(p, points) for p in targets)
         for name, labels in splits.items():
-            cv = mean(error(p, (q for q, g in zip(points, labels) if g != label))
-                      for p, label in zip(points, labels))
+            cv = mean(
+                error(p, (q for q, g in zip(points, labels) if g != label))
+                for p, label in zip(points, labels)
+            )
             yield (domain, name), (report["splits"][name]["w1_m"], cv, truth, abs(cv - truth))
 
 
